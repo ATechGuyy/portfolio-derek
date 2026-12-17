@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio de Derek Allen Oriol — Collège Catts Pressoir, Secondaire 4, Port-au-Prince. Web, 3D &amp; FinTech autour de CodGeni et UNIFLOW." />
+  <meta name="theme-color" content="#000000" />
+  <title>Derek Allen Oriol — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <!-- 1. HERO : PRÉSENTATION CONCISE + SCULPTURE 3D MONOCHROME -->
+    <section class="hero section-dark" id="accueil">
+      <canvas id="hero-3d" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="container hero-layout">
+        <div class="hero-content reveal">
+          <h1 class="hero-title">Derek Allen Oriol.</h1>
+          <p class="hero-desc">
+            Élève en Secondaire 4 au <strong>Collège Catts Pressoir</strong> à Port-au-Prince et créateur en
+            <strong>Web, 3D &amp; FinTech</strong>, je conçois des expériences numériques simples, fluides et fiables autour de
+            <strong>CodGeni</strong> et <strong>UNIFLOW</strong>.
+          </p>
+          <a href="#uniflow" class="pill-btn pill-light">
+            <span>Voir les projets</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+
+        <div class="hero-sculpt-hint" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- 2. PROJET 01 : UNIFLOW + IPHONE TITANE 3D INTERACTIF -->
+    <section class="showcase section-obsidian" id="uniflow">
+      <div class="container showcase-grid">
+        <div class="showcase-copy reveal">
+          <h2 class="section-heading">UNIFLOW</h2>
+          <p class="section-lead">Paiements mobiles &amp; terminaux POS pour Haïti.</p>
+          <p class="section-text">
+            Plateforme de paiement unifiée reliant MonCash, NatCash, KashPaw et les transactions USSD hors ligne. Pensée pour rester rapide même en connexion 2G, sécurisée de bout en bout et adaptée aux commerçants sur Kiosque Android.
+          </p>
+          <div class="tag-row">
+            <span>TypeScript</span>
+            <span>React &amp; Three.js</span>
+            <span>PostgreSQL</span>
+            <span>Sécurité FinTech</span>
+          </div>
+          <a href="https://uniflow.codgeni.com" target="_blank" rel="noopener noreferrer" class="pill-btn pill-outline-light">
+            <span>uniflow.codgeni.com</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="stage-3d reveal" id="iphone-zone" title="Glisser ou survoler pour incliner en 3D">
+          <div class="iphone-3d" id="iphone-3d">
+            <div class="iphone-depth" aria-hidden="true"></div>
+            <div class="iphone-bezel">
+              <div class="iphone-island" aria-hidden="true"></div>
+              <div class="iphone-screen">
+                <div class="screen-sheen" id="iphone-sheen" aria-hidden="true"></div>
+                <span class="mini-domain">uniflow.codgeni.com</span>
+                <div class="mini-card">
+                  <span class="mini-k">Solde Temps Réel</span>
+                  <strong class="mini-v">248 950 HTG</strong>
+                  <div class="mini-rails">
+                    <span>MonCash</span>
+                    <span>NatCash</span>
+                    <span>KashPaw</span>
+                  </div>
+                </div>
+                <div class="mini-rows">
+                  <div class="mini-row"><span>Terminal POS</span><strong>Synchronisé</strong></div>
+                  <div class="mini-row"><span>Mode Bas Débit</span><strong>&lt; 120 o</strong></div>
+                  <div class="mini-row"><span>Chiffrement</span><strong>Ed25519 · FIDO2</strong></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PROJET 02 : CODGENI + VITRINE VERRE 3D -->
+    <section class="showcase section-light" id="codgeni">
+      <div class="container showcase-grid showcase-reverse">
+        <div class="stage-3d reveal" id="slab-zone" title="Survolez pour explorer la profondeur 3D">
+          <div class="glass-slab" id="glass-slab">
+            <div class="slab-shadow" aria-hidden="true"></div>
+            <div class="slab-chrome">
+              <div class="dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <span class="slab-url">codgeni.com</span>
+            </div>
+            <div class="slab-body">
+              <div class="slab-float-layer">
+                <p class="slab-k">Réalisations Web &amp; Digitales</p>
+                <ul class="client-list">
+                  <li><strong>Condor École de Football</strong><span>Plateforme partenaire</span></li>
+                  <li><strong>Restaurant Bistro</strong><span>Expérience client</span></li>
+                  <li><strong>L’Artisan Ayisyen</strong><span>Vitrine culturelle</span></li>
+                  <li><strong>RenovArt</strong><span>Architecture &amp; Web</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="showcase-copy reveal">
+          <h2 class="section-heading">CodGeni</h2>
+          <p class="section-lead">Sites web sur mesure, applications &amp; automatisation IA.</p>
+          <p class="section-text">
+            Studio de développement web créant des interfaces rapides, soignées et orientées résultats pour des entreprises et institutions : design responsive, animations fluides, référencement SEO et assistants intelligents.
+          </p>
+          <div class="tag-row tag-row-dark">
+            <span>Next.js</span>
+            <span>HTML · CSS · JS</span>
+            <span>Motion 3D</span>
+            <span>SEO &amp; IA</span>
+          </div>
+          <a href="https://codgeni.com" target="_blank" rel="noopener noreferrer" class="pill-btn pill-dark">
+            <span>codgeni.com</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. COMPÉTENCES ESSENTIELLES -->
+    <section class="skills-band section-dark" id="competences">
+      <div class="container">
+        <h2 class="section-heading reveal">Compétences</h2>
+        <p class="section-lead reveal" style="margin-bottom: 44px;">L’essentiel de ma maîtrise technique.</p>
+
+        <div class="minimal-grid">
+          <article class="mini-bento tilt-3d reveal">
+            <span class="mb-num">01</span>
+            <h3>Frontend &amp; 3D Web</h3>
+            <p>HTML5, CSS3, JavaScript, React, Next.js et scènes 3D fluides pensées pour chaque écran.</p>
+          </article>
+
+          <article class="mini-bento tilt-3d reveal">
+            <span class="mb-num">02</span>
+            <h3>Backend &amp; FinTech</h3>
+            <p>Node.js, bases PostgreSQL, APIs résilientes et paiements mobiles (MonCash, NatCash, USSD).</p>
+          </article>
+
+          <article class="mini-bento tilt-3d reveal">
+            <span class="mb-num">03</span>
+            <h3>Sécurité &amp; Fiabilité</h3>
+            <p>Chiffrement, authentification forte, bonnes pratiques réseaux et protection des données.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. DERNIÈRE SECTION : CE QUE JE SUIS DÉSORMAIS CAPABLE DE FAIRE -->
+    <section class="capable-band section-aluminum" id="capacites">
+      <div class="container">
+        <div class="capable-head reveal">
+          <h2 class="section-heading">Ce que je suis désormais capable de faire</h2>
+          <p class="section-text capable-intro">
+            Concevoir, animer, sécuriser et mettre en ligne un site ou une application complète de A à Z — de la première idée jusqu’à un produit réel utilisable au quotidien.
+          </p>
+        </div>
+
+        <div class="capable-grid">
+          <article class="capable-card tilt-3d reveal">
+            <span class="cb-num">01</span>
+            <h3>Interfaces &amp; Animations 3D</h3>
+            <p>Bâtir des expériences web modernes, épurées et animées en 3D (HTML/CSS/JS, React ou Three.js) avec un rendu fluide sur ordinateur comme sur téléphone.</p>
+          </article>
+
+          <article class="capable-card tilt-3d reveal">
+            <span class="cb-num">02</span>
+            <h3>Systèmes &amp; Paiements Mobiles</h3>
+            <p>Connecter des APIs, bases de données et solutions FinTech (MonCash, NatCash, KashPaw, USSD) capables de rester stables même sur réseau limité.</p>
+          </article>
+
+          <article class="capable-card tilt-3d reveal">
+            <span class="cb-num">03</span>
+            <h3>Sécurisation &amp; Mise en Ligne</h3>
+            <p>Protéger les données par le chiffrement et l’authentification forte, optimiser le référencement et déployer des plateformes complètes comme CodGeni et UNIFLOW.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mini-footer section-dark">
+    <div class="container footer-row">
+      <span>Derek Allen Oriol · Secondaire 4</span>
+      <div class="footer-links">
+        <a href="https://codgeni.com" target="_blank" rel="noopener noreferrer">codgeni.com</a>
+        <a href="https://uniflow.codgeni.com" target="_blank" rel="noopener noreferrer">uniflow.codgeni.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
